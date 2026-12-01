@@ -73,7 +73,7 @@ python agent.py
 O agente iniciará no modo de conversa interativa. Digite sua mensagem e pressione Enter:
 
 ```
-Agente do Zero — INEMA.CLUB
+Agente do Zero — ARCKHÉ
 Pressione Ctrl+C para sair
 
 Você: Quanto é 15% de 2400?
@@ -231,7 +231,7 @@ Este projeto está licenciado sob a **Licença MIT**.
 ```
 MIT License
 
-Copyright (c) 2025 INEMA.CLUB
+Copyright (c) 2025 ARCKHÉ
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

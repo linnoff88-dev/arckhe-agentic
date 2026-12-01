@@ -1,6 +1,6 @@
 """
 Agente do Zero — Agentic Engineering Masterclass
-INEMA.CLUB — Projeto 1: Agente sem framework
+ARCKHÉ — Projeto 1: Agente sem framework
 
 Demonstra o loop agentic manual com Anthropic API:
 - Tools (function calling)
@@ -148,7 +148,7 @@ def executar_agente(mensagem_usuario: str, max_iteracoes: int = 10) -> str:
 # ─── MAIN ─────────────────────────────────────────────────────────────────────
 
 if __name__ == "__main__":
-    print("Agente do Zero — INEMA.CLUB")
+    print("Agente do Zero — ARCKHÉ")
     print("Pressione Ctrl+C para sair\n")
 
     while True:
