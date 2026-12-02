@@ -128,7 +128,7 @@
 1. ✅ Botões SEMPRE à esquerda — `justify-start`
 2. ✅ Números em círculo nos tópicos — NÃO setas
 3. ✅ 3 seções por tópico — O que é / Por que aprender / Conceitos-chave
-4. ✅ INEMA.CLUB em todas as páginas — `text-sky-400`
+4. ✅ ARCKHÉ AI em todas as páginas — `text-sky-400`
 5. ✅ Light mode CSS — bloco completo obrigatório
 6. ✅ Título do módulo com `text-2xl font-bold`
 7. ✅ Cores corretas da trilha

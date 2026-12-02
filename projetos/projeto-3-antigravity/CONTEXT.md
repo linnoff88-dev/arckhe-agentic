@@ -51,7 +51,7 @@
 ## Estrutura de Diretórios
 
 ```
-meu-projeto-agentic/
+meu-projeto-arckhe-agentic/
 ├── CONTEXT.md              # Este arquivo — contexto do agente
 ├── ARCHITECTURE.md         # Documentação de arquitetura
 ├── workspace.json          # Configuração do Antigravity

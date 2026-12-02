@@ -150,7 +150,7 @@ As secoes essenciais sao:
 cd /caminho/do/seu/projeto
 
 # Copiar o template
-cp /home/nmaldaner/projetos/agentic/projetos/projeto-4-codex/AGENTS.md ./AGENTS.md
+cp /home/nmaldaner/projetos/arckhe-agentic/projetos/projeto-4-codex/AGENTS.md ./AGENTS.md
 
 # Abrir no editor e personalizar
 code AGENTS.md   # VS Code
@@ -194,7 +194,7 @@ O arquivo `.codex/config.toml` controla o comportamento padrao do Codex. Configu
 mkdir -p .codex
 
 # Copiar a configuracao base
-cp /home/nmaldaner/projetos/agentic/projetos/projeto-4-codex/.codex/config.toml ./.codex/config.toml
+cp /home/nmaldaner/projetos/arckhe-agentic/projetos/projeto-4-codex/.codex/config.toml ./.codex/config.toml
 ```
 
 ### 4.2 Verificar a configuracao
@@ -400,7 +400,7 @@ echo "Codigo de saida: $?"
 ```bash
 # No repositorio do seu projeto
 mkdir -p .github/workflows
-cp /home/nmaldaner/projetos/agentic/projetos/projeto-4-codex/exemplos/github-actions.yml .github/workflows/ai-review.yml
+cp /home/nmaldaner/projetos/arckhe-agentic/projetos/projeto-4-codex/exemplos/github-actions.yml .github/workflows/ai-review.yml
 ```
 
 ### 7.3 Configurar o secret da API key

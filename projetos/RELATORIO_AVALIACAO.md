@@ -27,7 +27,7 @@
 - 13 testes unitários passando (dispatcher + loop agentic com mock)
 - Arquitetura extensível com `tools/weather_tool.py` como exemplo plug-and-play
 - `ROTEIRO.md` pedagógico excelente — 7 passos progressivos com tempos estimados
-- Design system HTML correto: orange, INEMA.CLUB, light mode, círculos numerados
+- Design system HTML correto: orange, ARCKHÉ AI, light mode, círculos numerados
 
 ### Problemas Encontrados
 
@@ -166,4 +166,4 @@
 ---
 
 *Relatório gerado com Claude Opus 4.6 — 2026-03-03*
-*Agentic Engineering Masterclass · INEMA.CLUB*
+*Agentic Engineering Masterclass · ARCKHÉ AI*

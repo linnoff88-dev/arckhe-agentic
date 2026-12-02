@@ -172,7 +172,7 @@ PASSO 6 — RODAR OS PRIMEIROS COMANDOS
 
 Navegue ate o diretorio do projeto:
 
-  cd /home/nmaldaner/projetos/agentic/projetos/projeto-4-codex
+  cd /home/nmaldaner/projetos/arckhe-agentic/projetos/projeto-4-codex
 
 Inicie o Codex em modo interativo:
 

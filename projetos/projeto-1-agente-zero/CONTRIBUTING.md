@@ -30,7 +30,7 @@ cd agentic-masterclass/projetos/projeto-1-agente-zero
 ### 3. Configure o remote upstream (repositório original)
 
 ```bash
-git remote add upstream https://github.com/INEMA-CLUB/agentic-masterclass.git
+git remote add upstream https://github.com/ARCKHÉ AI/agentic-masterclass.git
 ```
 
 ### 4. Mantenha seu fork atualizado antes de começar
